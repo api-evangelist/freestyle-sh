@@ -72,19 +72,29 @@ Freestyle is the infrastructure for code you didn't write — VMs and Git for AI
 
 Everything profiled for Freestyle is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/freestyle-sh/](https://apis.io/providers/freestyle-sh/)** — or go straight to one of the APIs or properties below.
 
-### APIs (11)
+### APIs (21)
 
 - [Freestyle Auth API](https://apis.io/apis/freestyle-sh/freestyle-sh-auth-api/) — The Auth API from Freestyle — 2 operation(s) for auth.
 - [Freestyle Certs API](https://apis.io/apis/freestyle-sh/freestyle-sh-certs-api/) — APIs for managing SSL certificates.
 - [Freestyle Cron API](https://apis.io/apis/freestyle-sh/freestyle-sh-cron-api/) — The Cron API from Freestyle — 5 operation(s) for cron.
 - [Freestyle DNS API](https://apis.io/apis/freestyle-sh/freestyle-sh-dns-api/) — APIs for managing DNS records.
-- [Freestyle Domains API](https://apis.io/apis/freestyle-sh/freestyle-sh-domains-api/) — APIs for managing domains. This is only relevant when you want to start to deploy to custom domains. Please read [this…
 - [Freestyle Execute API](https://apis.io/apis/freestyle-sh/freestyle-sh-execute-api/) — APIs for running code. Send the code using the [execute](#tag/execute/POST/execute/v1/execute) endpoint, and you'll get the output back. Works with any…
 - [Freestyle Git API](https://apis.io/apis/freestyle-sh/freestyle-sh-git-api/) — APIs for managing git repositories and accessing git objects like commits, trees, blobs, tags, and refs.
 - [Freestyle Identity API](https://apis.io/apis/freestyle-sh/freestyle-sh-identity-api/) — APIs for managing identities and access tokens.
 - [Freestyle Observability API](https://apis.io/apis/freestyle-sh/freestyle-sh-observability-api/) — APIs for observability.
-- [Freestyle VM API](https://apis.io/apis/freestyle-sh/freestyle-sh-vm-api/) — APIs for managing lightweight virtual machines (VMs) to run your code in isolated environments.
 - [Freestyle Web API](https://apis.io/apis/freestyle-sh/freestyle-sh-web-api/) — APIs for deploying websites. We handle node modules caching, scaling, certificates and the whole end to end process. Send the code using the…
+- [Freestyle Background requests API](https://apis.io/apis/freestyle-sh/freestyle-sh-background-requests-api/) — Run any call server-side and poll for its result: send `x-freestyle-background-after-secs: <n>` on the original request, and if it outlives that window you…
+- [Freestyle Filesystem API](https://apis.io/apis/freestyle-sh/freestyle-sh-filesystem-api/) — Read and write files inside a running VM
+- [Freestyle Firewall API](https://apis.io/apis/freestyle-sh/freestyle-sh-firewall-api/) — The Firewall API from Freestyle — 6 operation(s) for firewall.
+- [Freestyle Hardware API](https://apis.io/apis/freestyle-sh/freestyle-sh-hardware-api/) — The Hardware API from Freestyle — 4 operation(s) for hardware.
+- [Freestyle Identities API](https://apis.io/apis/freestyle-sh/freestyle-sh-identities-api/) — Scoped access for your end users: identities, tokens, and per-VM grants
+- [Freestyle Snapshots API](https://apis.io/apis/freestyle-sh/freestyle-sh-snapshots-api/) — Capture a VM's exact state, memory and disk, and boot new VMs from it
+- [Freestyle TLS API](https://apis.io/apis/freestyle-sh/freestyle-sh-tls-api/) — The TLS API from Freestyle — 8 operation(s) for tls.
+- [Freestyle Tunnels API](https://apis.io/apis/freestyle-sh/freestyle-sh-tunnels-api/) — The Tunnels API from Freestyle — 8 operation(s) for tunnels.
+- [Freestyle VMs API](https://apis.io/apis/freestyle-sh/freestyle-sh-vms-api/) — Boot, control, and run commands in your VMs
+- [Freestyle VPCs API](https://apis.io/apis/freestyle-sh/freestyle-sh-vpcs-api/) — Private networks your VMs can share
+- [Freestyle Customers API](https://apis.io/apis/freestyle-sh/freestyle-sh-customers-api/) — The Customers API from Freestyle, for customers.
+- [Freestyle Domains API](https://apis.io/apis/freestyle-sh/freestyle-sh-domains-api/) — APIs for managing domains. This is only relevant when you want to start to deploy to custom domains. Please read this guide to understand how deployments…
 
 ### Published properties
 
@@ -94,7 +104,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Freestyle Sh Agentic Access](https://apis.io/agentic-access/freestyle-sh/freestyle-sh-agentic-access/)
+- [Freestyle Agentic Access](https://apis.io/agentic-access/freestyle-sh/freestyle-sh-agentic-access/)
 
 #### JSON Schema (2)
 
@@ -140,36 +150,38 @@ Postman and Open Collection request collections.
 - [Freestyle Cron Auth Execute API](https://apis.io/collections/freestyle-sh/postman-freestyle-sh-execute-api/)
 - …and 5 more published on APIs.io
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Freestyle — jsonschema rules](https://apis.io/rules/freestyle-sh/freestyle-sh-jsonschema-spectral-rules/)
+- [Freestyle API Rules](https://apis.io/rules/freestyle-sh/freestyle-sh-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Freestyle Sh Authentication](https://apis.io/security/freestyle-sh/freestyle-sh-authentication/)
-- [Freestyle Sh Domain Security](https://apis.io/security/freestyle-sh/freestyle-sh-domain-security/)
+- [Freestyle Authentication](https://apis.io/security/freestyle-sh/freestyle-sh-authentication/)
+- [Freestyle Domain Security](https://apis.io/security/freestyle-sh/freestyle-sh-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Freestyle Sh Plans Pricing](https://apis.io/plans/freestyle-sh/freestyle-sh-plans-pricing/)
+- [Freestyle Plans Pricing](https://apis.io/plans/freestyle-sh/freestyle-sh-plans-pricing/)
+- [Freestyle Price Estimates](https://apis.io/plans/freestyle-sh/freestyle-sh-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Freestyle Sh Rate Limits](https://apis.io/rate-limits/freestyle-sh/freestyle-sh-rate-limits/)
+- [Freestyle Rate Limits](https://apis.io/rate-limits/freestyle-sh/freestyle-sh-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Freestyle Sh Finops](https://apis.io/finops/freestyle-sh/freestyle-sh-finops/)
+- [Freestyle Finops](https://apis.io/finops/freestyle-sh/freestyle-sh-finops/)
 
 ## Where to find this API
 
@@ -178,7 +190,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.freestyle.sh/)
 - [Documentation](https://docs.freestyle.sh)
 - [Getting started](https://docs.freestyle.sh/v2/about)
+- [API reference](https://www.freestyle.sh/llms.txt)
 - [Pricing](https://www.freestyle.sh/pricing)
+- [Changelog](https://www.freestyle.sh/changelog)
 - [Blog](https://www.freestyle.sh/blog)
 - [Privacy policy](https://www.freestyle.sh/privacy)
 - [GitHub](https://github.com/freestyle-sh)
@@ -186,18 +200,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 51.3** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 56.1** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 62.5 |
-| Contract quality | 66.7 |
+| Discoverability | 69.6 |
+| Contract quality | 76.4 |
 | Contract governance | 9.8 |
-| Operational transparency | 28.9 |
+| Operational transparency | 26.2 |
 | Developer ergonomics | 67.9 |
-| Access clarity | 50.0 |
+| Access clarity | 63.8 |
 
-**Agent readiness 26.4** — agent-aware
+**Agent readiness 28.7** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -208,7 +222,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -222,8 +236,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 19.1** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 13.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/freestyle-sh/](https://apis.io/providers/freestyle-sh/).
 
