@@ -106,11 +106,18 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Freestyle Agentic Access](https://apis.io/agentic-access/freestyle-sh/freestyle-sh-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (9)
 
 The data models the API reads and writes.
 
 - [Freestyle Repository](https://apis.io/schemas/freestyle-sh/freestyle-repository/)
+- [Customer](https://apis.io/schemas/freestyle-sh/freestyle-sh-customer/)
+- [DomainVerification](https://apis.io/schemas/freestyle-sh/freestyle-sh-domain-verification/)
+- [DomainVerificationRequest](https://apis.io/schemas/freestyle-sh/freestyle-sh-domain-verification-request/)
+- [DomainVerified](https://apis.io/schemas/freestyle-sh/freestyle-sh-domain-verified/)
+- [FreestyleSandboxDomainMapping](https://apis.io/schemas/freestyle-sh/freestyle-sh-freestyle-sandbox-domain-mapping/)
+- [PlaceholderBranding](https://apis.io/schemas/freestyle-sh/freestyle-sh-placeholder-branding/)
+- [SetPlaceholderBrandingRequest](https://apis.io/schemas/freestyle-sh/freestyle-sh-set-placeholder-branding-request/)
 - [Freestyle VM](https://apis.io/schemas/freestyle-sh/freestyle-vm/)
 
 #### JSON-LD (1)
